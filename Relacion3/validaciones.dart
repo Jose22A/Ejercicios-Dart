@@ -13,9 +13,7 @@ bool isRGB(String str) {
 // Función que comprueba si una cadena de texto tiene formato de dirección web (URL) válida
 bool isURL(String str) {
   // Verifica mediante expresión regular si cumple la estructura de protocolo http/https, dominio y extensión
-  return new RegExp(
-    r"^https?:\/\/(?:www\.)?[-a-zA-Z0-9@:%._\+~#=]{1,256}\.[a-zA-Z0-9()]{1,6}\b(?:[-a-zA-Z0-9()@:%_\+.~#?&\/=]*)$",
-  ).hasMatch(str);
+  return new RegExp(r"^https?:\/\/(?:www\.)?[-a-zA-Z0-9@:%._\+~#=]{1,256}\.[a-zA-Z0-9()]{1,6}\b(?:[-a-zA-Z0-9()@:%_\+.~#?&\/=]*)$").hasMatch(str);
 }
 
 // Función que comprueba si una cadena de texto tiene formato de correo electrónico válido
